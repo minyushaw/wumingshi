@@ -460,31 +460,7 @@ EDGE_HOSTS = [
     h.strip()
     for h in os.environ.get(
         "EDGE_HOSTS",
-        ""cf.xreak.top", "cloudflare-ip.mofashi.ltd", "mvnrepository.com", "my.vultr.com",
-        "moegirl.icu", "worldvectorlogo.com", "syncfusion.com", "www.dwk.com",
-        "www.elysee.fr", "debot.ai", "dnew.cc", "9mod.com",
-        "fictiv.com", "db-ip.com", "cloudflare.tv", "ncc.gov.ng",
-        "www.whoer.net", "resources.biginterview.com", "cnllm.com", "ahrefs.com",
-        "form.assaabloy.com", "esm.run", "www.spacex.com", "assets.bizclikmedia.net",
-        "japan.com", "cf.468123.xyz", "dx.doi.org", "noc.one",
-        "singapore.com", "support.communilink.net", "sellerlogic.com", "redis.io",
-        "cfplus.255520.xyz", "99.co", "www.npmjs.com", "www.vmware.com",
-        "dogechain.info", "www.acces-maroc.ma", "cf.777791.xyz", "www.nomios.com",
-        "cfip.1323123.xyz", "email.lg.com", "idc.urkeji.com", "p.etime.vip",
-        "qoj.ac", "cf.yj250.bond", "vayyar.com", "cdnjs.loli.net",
-        "cdn.violet.vin", "buyshoes.shop", "dango.co", "ping.pe",
-        "ncdc.gov.ng", "www.itedev.com", "example.com", "www.visa.com.hk",
-        "www.loc.gov", "informahealthcare.com", "cdn.nodeimage.com", "aimagazine.com",
-        "envato.com", "api2-ide.imgnxa.com", "www.postman.com", "w3.org",
-        "packtpub.com", "www.timbuktutravel.com", "www.applevis.com", "www.oopt.eu.cc",
-        "img.css.sd", "smapi.xystem138.com", "duggal.com", "www.donaldjtrump.com",
-        "www.swowd.com", "www.revechat.com", "cf-ip-site.vov.moe", "www.dentoncounty.gov",
-        "api.uniapi.io", "ali.nonull.pp.ua", "wppaunz.com", "crinacle.com",
-        "aandd.co.jp", "www.redboxtools.com", "www.trumpinternationalrealty.com", "hubspot.com",
-        "www.meteorelectrical.com", "salaryexpert.com", "cdn.ddeed.de", "mail.murata.com",
-        "www.mlkj888.com", "builtbybuffalo.com", "www.petronaftco.com", "themeisle.com",
-        "cf.vvhan.com", "www.hypixel.net", "cf.0sm.com", "www.blibli.com",
-        "help.kolet.com", "www.speedtest.net", "pubs.acs.org",
+        "cf.xreak.top,cloudflare-ip.mofashi.ltd,mvnrepository.com,my.vultr.com,moegirl.icu,worldvectorlogo.com,syncfusion.com,www.dwk.com,www.elysee.fr,debot.ai,dnew.cc,9mod.com,fictiv.com,db-ip.com,cloudflare.tv,ncc.gov.ng,www.whoer.net,resources.biginterview.com,cnllm.com,ahrefs.com,form.assaabloy.com,esm.run,www.spacex.com,assets.bizclikmedia.net,japan.com,cf.468123.xyz,dx.doi.org,noc.one,singapore.com,support.communilink.net,sellerlogic.com,redis.io,cfplus.255520.xyz,99.co,www.npmjs.com,www.vmware.com,dogechain.info,www.acces-maroc.ma,cf.777791.xyz,www.nomios.com,cfip.1323123.xyz,email.lg.com,idc.urkeji.com,p.etime.vip,qoj.ac,cf.yj250.bond,vayyar.com,cdnjs.loli.net,cdn.violet.vin,buyshoes.shop,dango.co,ping.pe,ncdc.gov.ng,www.itedev.com,example.com,www.visa.com.hk,www.loc.gov,informahealthcare.com,cdn.nodeimage.com,aimagazine.com,envato.com,api2-ide.imgnxa.com,www.postman.com,w3.org,packtpub.com,www.timbuktutravel.com,www.applevis.com,www.oopt.eu.cc,img.css.sd,smapi.xystem138.com,duggal.com,www.donaldjtrump.com,www.swowd.com,www.revechat.com,cf-ip-site.vov.moe,www.dentoncounty.gov,api.uniapi.io,ali.nonull.pp.ua,wppaunz.com,crinacle.com,aandd.co.jp,www.redboxtools.com,www.trumpinternationalrealty.com,hubspot.com,www.meteorelectrical.com,salaryexpert.com,cdn.ddeed.de,mail.murata.com,www.mlkj888.com,builtbybuffalo.com,www.petronaftco.com,themeisle.com,cf.vvhan.com,www.hypixel.net,cf.0sm.com,www.blibli.com,help.kolet.com,www.speedtest.net,pubs.acs.org"
     ).split(",")
     if h.strip()
 ]

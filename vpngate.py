@@ -51,7 +51,7 @@ VPNGATE_MIRROR = os.environ.get(
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json",
 )
 # 已部署的 Cloudflare Worker 检测接口 (GET /check?proxyip=host:port, 实测确认)
-WORKER_CHECK_URL = os.environ.get("CHECK_WORKER", "https://check.helei.kdns.fr/check?sstp=vpn:vpn@")
+WORKER_CHECK_URL = os.environ.get("CHECK_WORKER", "https://1.1186.us.ci/check?sstp=vpn:vpn@")
 CONCURRENCY = max(1, int(os.environ.get("CHECK_CONCURRENCY", "32")))   # 与 Worker 网页端一致的并发模型
 CHECK_TIMEOUT = float(os.environ.get("CHECK_TIMEOUT", "90"))          # 单请求客户端超时 (秒)
 MAX_CHECK_NODES = int(os.environ.get("MAX_CHECK_NODES", "0"))         # 0=不限; 本地测试可设小值
@@ -460,8 +460,31 @@ EDGE_HOSTS = [
     h.strip()
     for h in os.environ.get(
         "EDGE_HOSTS",
-        "saas.072159.xyz:443,hzytjy.cn:443,ali.nonull.pp.ua:443,auto.dolby.dpdns.org:443,"
-        "cdn.cnno.de:443,saas.sin.fan:443,cf.777791.xyz:443",
+        ""cf.xreak.top", "cloudflare-ip.mofashi.ltd", "mvnrepository.com", "my.vultr.com",
+        "moegirl.icu", "worldvectorlogo.com", "syncfusion.com", "www.dwk.com",
+        "www.elysee.fr", "debot.ai", "dnew.cc", "9mod.com",
+        "fictiv.com", "db-ip.com", "cloudflare.tv", "ncc.gov.ng",
+        "www.whoer.net", "resources.biginterview.com", "cnllm.com", "ahrefs.com",
+        "form.assaabloy.com", "esm.run", "www.spacex.com", "assets.bizclikmedia.net",
+        "japan.com", "cf.468123.xyz", "dx.doi.org", "noc.one",
+        "singapore.com", "support.communilink.net", "sellerlogic.com", "redis.io",
+        "cfplus.255520.xyz", "99.co", "www.npmjs.com", "www.vmware.com",
+        "dogechain.info", "www.acces-maroc.ma", "cf.777791.xyz", "www.nomios.com",
+        "cfip.1323123.xyz", "email.lg.com", "idc.urkeji.com", "p.etime.vip",
+        "qoj.ac", "cf.yj250.bond", "vayyar.com", "cdnjs.loli.net",
+        "cdn.violet.vin", "buyshoes.shop", "dango.co", "ping.pe",
+        "ncdc.gov.ng", "www.itedev.com", "example.com", "www.visa.com.hk",
+        "www.loc.gov", "informahealthcare.com", "cdn.nodeimage.com", "aimagazine.com",
+        "envato.com", "api2-ide.imgnxa.com", "www.postman.com", "w3.org",
+        "packtpub.com", "www.timbuktutravel.com", "www.applevis.com", "www.oopt.eu.cc",
+        "img.css.sd", "smapi.xystem138.com", "duggal.com", "www.donaldjtrump.com",
+        "www.swowd.com", "www.revechat.com", "cf-ip-site.vov.moe", "www.dentoncounty.gov",
+        "api.uniapi.io", "ali.nonull.pp.ua", "wppaunz.com", "crinacle.com",
+        "aandd.co.jp", "www.redboxtools.com", "www.trumpinternationalrealty.com", "hubspot.com",
+        "www.meteorelectrical.com", "salaryexpert.com", "cdn.ddeed.de", "mail.murata.com",
+        "www.mlkj888.com", "builtbybuffalo.com", "www.petronaftco.com", "themeisle.com",
+        "cf.vvhan.com", "www.hypixel.net", "cf.0sm.com", "www.blibli.com",
+        "help.kolet.com", "www.speedtest.net", "pubs.acs.org"，
     ).split(",")
     if h.strip()
 ]
@@ -522,8 +545,8 @@ def build_hosts_text(data):
 
 
 # edgetunnel 完整订阅 (vless://) 配置
-EDT_UUID = os.environ.get("EDT_UUID", "90c14586-42a5-4c30-959d-8b36608d67f7")
-EDT_DOMAIN = os.environ.get("EDT_DOMAIN", "ed.xiaolei.qzz.io")
+EDT_UUID = os.environ.get("EDT_UUID", "6d497be8-3431-48a1-a1cc-867f3008d1b2")
+EDT_DOMAIN = os.environ.get("EDT_DOMAIN", "2.1186.us.ci")
 EDT_FINGERPRINT = os.environ.get("EDT_FINGERPRINT", "chrome")
 SUB_URL = os.environ.get("SUB_URL", "https://jerylihub.github.io/gate/sub.txt")
 

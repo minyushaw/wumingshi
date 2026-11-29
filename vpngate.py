@@ -484,7 +484,7 @@ EDGE_HOSTS = [
         "www.meteorelectrical.com", "salaryexpert.com", "cdn.ddeed.de", "mail.murata.com",
         "www.mlkj888.com", "builtbybuffalo.com", "www.petronaftco.com", "themeisle.com",
         "cf.vvhan.com", "www.hypixel.net", "cf.0sm.com", "www.blibli.com",
-        "help.kolet.com", "www.speedtest.net", "pubs.acs.org"，
+        "help.kolet.com", "www.speedtest.net", "pubs.acs.org",
     ).split(",")
     if h.strip()
 ]
